@@ -1,10 +1,24 @@
 {
  "schema": "ax-telegram/1",
- "posts": {},
+ "posts": {
+  "2026-12-08": {
+   "message_id": 2,
+   "hash": "64e38aef1e29e577",
+   "sent_at": "2026-12-08T17:56:28+09:00",
+   "edited_at": null
+  }
+ },
  "check": {
-  "ok": false,
+  "ok": true,
+  "bot": "@hc_credit_risk_daily_bot",
   "chat": "@hc_credit_risk_daily",
-  "error": "텔레그램 오류(400): Bad Request: member list is inaccessible",
-  "at": "2026-12-08T17:52:12+09:00"
+  "title": "신용리스크관리팀 Daily Newsletter",
+  "subscribers": 2,
+  "error": null,
+  "at": "2026-12-08T17:56:27+09:00"
+ },
+ "last": {
+  "at": "2026-12-08T17:56:28+09:00",
+  "result": "2026-12-08 게시"
  }
 }
