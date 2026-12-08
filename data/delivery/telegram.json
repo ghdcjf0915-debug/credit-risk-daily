@@ -1,0 +1,10 @@
+{
+ "schema": "ax-telegram/1",
+ "posts": {},
+ "check": {
+  "ok": false,
+  "chat": "@hc_credit_risk_daily",
+  "error": "봇 토큰이 없습니다. 저장소 Settings › Secrets and variables › Actions에 TELEGRAM_BOT_TOKEN을 넣어 주세요.",
+  "at": "2026-12-08T17:32:24+09:00"
+ }
+}
