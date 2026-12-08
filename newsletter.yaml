@@ -13,7 +13,7 @@ news_title: 리스크 동향 # 사이트 '이번 호 ○○' 제목
 
 site_url: "https://ghdcjf0915-debug.github.io/credit-risk-daily"                # 예: https://아이디.github.io/finance-daily
 github_repo: "ghdcjf0915-debug/credit-risk-daily"             # 예: 아이디/finance-daily
-telegram: "hc_credit_risk_daily"                   # 텔레그램 공개 채널 주소(@ 없이, t.me 주소)
+telegram: "hc_credit_risk_daily"                   # 텔레그램 공개 채널 주소(@ 없이)
 short_url: ""                  # 무료 단축 링크(팀원 안내·QR용)
 data_tab: false                # 추적 탭(확장 시연) 사용 여부
 
