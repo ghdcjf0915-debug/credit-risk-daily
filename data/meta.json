@@ -7,7 +7,7 @@
  "team": "하나캐피탈 신용리스크관리팀",
  "news_title": "리스크 동향",
  "data_tab": false,
- "telegram": "",
+ "telegram": "hc_credit_risk_daily",
  "send_at": "07:30",
  "web_url": "https://ghdcjf0915-debug.github.io/credit-risk-daily",
  "hub_url": ""
